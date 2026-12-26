@@ -35,3 +35,7 @@ The same arguments produce the same output.
 
 ## Governance
 See [SECURITY.md](SECURITY.md) and [branch protection](docs/branch-protection.md).
+
+## Secret scanning
+
+Run `./scripts/verify_secret_scan.sh` to check the secret scanning setup. It requires gitleaks.
